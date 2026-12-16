@@ -41,7 +41,7 @@ bgMetaMiner can be used in two ways:
 | Platform           | Recommended installation                |
 | ------------------ | --------------------------------------- |
 | **Windows**        | Prebuilt executable                     |
-| **Linux / Ubuntu** | Source distribution + Conda environment |
+| **Linux / Ubuntu** | Source distribution + Conda/python environment |
 
 > A GPU is **not required**. The distributed environment uses CPU-based PyTorch for NLP inference.
 
@@ -74,7 +74,7 @@ Linux users can run bgMetaMiner directly from the source distribution using the 
 You will need:
 
 * a 64-bit Linux system;
-* [Conda](https://docs.conda.io/) or Miniconda installed;
+* [Conda](https://docs.conda.io/) or Miniconda installed; Alternatively, `pip`-based installations are also possible.
 * an internet connection during environment creation and for downloading metadata from NCBI.
 
 ### 1. Download and extract bgMetaMiner
@@ -88,20 +88,73 @@ tar -xzf bgMetaMiner-<version>.tar.gz
 cd bgMetaMiner-<version>
 ```
 
-### 2. Create the Conda environment
+### 2. Create the Conda/Python-based virtual environment
 
-The archive contains an `environment.yml` with the tested versions of the required dependencies.
+#### Conda:
+
+The archive contains an `bgmetaminer_environment_conda.yml` with the tested versions of the required dependencies.
 
 Create the environment using:
 
 ```bash
-conda env create -f environment.yml
+conda env create -f bgmetaminer_environment_conda.yml
 ```
 
 Activate it:
 
 ```bash
 conda activate metaminer
+```
+
+#### Python/pip:
+For this, it is recommended to have python version `3.11.15`.
+
+The archive contains an `pip_requirements.txt` with the tested versions of the required dependencies.
+
+Create and activate the environment using:
+
+```bash
+python3.11 -m venv bgmetaminer
+source bgmetaminer/bin/activate
+```
+
+Then upgrade pip:
+```
+python -m pip install --upgrade pip setuptools wheel
+```
+
+Install requirements using:
+
+```bash
+pip install -r pip_requirements.txt
+```
+
+Verify the environment:
+```bash
+python --version
+pip check
+datasets --version
+dataformat --version
+```
+
+Check python dependencies before starting a run:
+```
+import pandas
+import numpy
+import polars
+import pyarrow
+import geopy
+import pycountry
+import rapidfuzz
+import plotly
+import dash
+import dash_bootstrap_components
+import dash_daq
+import torch
+import transformers
+import tkinter
+
+print("All dependencies imported successfully!")
 ```
 
 > The first installation may require some time because the environment includes PyTorch, Transformers, Polars, Dash, Plotly, and other runtime dependencies.
@@ -169,7 +222,7 @@ For example:
 
 ```bash
 python metaminer_CLI.py download \
-    --taxon "Escherichia coli" \
+    --taxon "Bacillus subtilis" \
     --outdir results
 ```
 
@@ -177,7 +230,7 @@ A genus can also be supplied:
 
 ```bash
 python metaminer_CLI.py download \
-    --taxon Escherichia \
+    --taxon Bacillus \
     --outdir results
 ```
 
@@ -185,7 +238,7 @@ NCBI Taxonomy IDs are also accepted:
 
 ```bash
 python metaminer_CLI.py download \
-    --taxon 562 \
+    --taxon 1423 \
     --outdir results
 ```
 
@@ -202,6 +255,18 @@ python metaminer_CLI.py download \
 ```
 
 ---
+
+## Visualize normalized metadata
+
+Dashboard by default loads at `http://localhost:8050/` when `download` or `normalize` option is used. However, normalized metadata can also be visualized separately using `dashboard` argument.
+
+```bash
+python metaminer_CLI.py dashboard \
+    --input AllMetadata_normalized.tsv \
+    --port any_port_id_default_is_8050 \
+```
+
+> Here, in order to avoid launching browser on WSLs or HPCs, `--no-browser` can be used. Similarly, to avoid launching dashboard entirely, `--no-dashboard` option can be used with `normalize` or `download` arguments.
 
 > ⚡ **Large datasets**
 >
