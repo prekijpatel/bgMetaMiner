@@ -210,7 +210,7 @@ python metaminer_CLI.py normalize \
     --outdir results
 ```
 
-bgMetaMiner will extract and normalize the available genome metadata and write the generated files to the specified output directory.
+bgMetaMiner will extract and normalize the available genome metadata and write the generated files to the specified output directory. 
 
 ---
 
@@ -275,6 +275,9 @@ python metaminer_CLI.py dashboard \
 The amount of memory and processing time required will depend on the number of genomes being analysed and the completeness of their associated metadata.
 
 ---
+
+## Output
+For a detailed description of the output column headers, including fields extracted from NCBI and those generated or normalized by bgMetaMiner, please refer to [OUTPUT_COLUMNS.txt](bgMetaMiner_Supplementary_Files/OUTPUT_COLUMNS.txt).
 
 # Interactive Metadata Exploration
 
