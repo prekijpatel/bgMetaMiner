@@ -20,8 +20,8 @@ It provides automated metadata extraction and normalization, including **NLP-bas
 
 bgMetaMiner can be used to:
 
-* retrieve prokaryotic genome metadata directly from NCBI;
-* process locally downloaded NCBI genome metadata files;
+* retrieve prokaryotic genome metadata (`json/jsonl`) directly from NCBI;
+* process locally downloaded NCBI genome metadata files (in `json/jsonl` formats only) ;
 * extract and organize assembly, sequencing, geographic, isolation-source, and related metadata;
 * normalize geographic information and other heterogeneous metadata fields;
 * normalize **host, source category, source, and sample information using an NLP-based model**;
