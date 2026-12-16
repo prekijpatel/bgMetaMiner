@@ -1,0 +1,367 @@
+bgMetaMiner — OUTPUT COLUMN REFERENCE
+=====================================
+
+Column names are case-sensitive and are reproduced as implemented.
+
+The output combines NCBI Datasets genome summary metadata, variable BioSample
+attributes (which are not inherently labelled/uniform across various all genomes),
+and bgMetaMiner-derived fields. The number of columns depends on the
+input dataset, particularly the union of all BioSample attribute names.
+A missing field does not imply a negative biological observation.
+
+QUICK REFERENCE: bgMetaMiner-generated fields
+--------------------------------------------
+Geography: country_name, country_common_name, country_three_lettered_name,
+           state_name, state_code
+Normalized Isolation sources classes from L1-L4: identified_host, source_category, source, sample
+Confidence scores for L1-L4 classifications: identified_host_conf, source_category_conf, source_conf, sample_conf
+Other: Annotation_category, Categorized_sequencing_technologies, Submission_year
+Extraction-stage derived fields: Annotation_available?, Annotation_from,
+           Reference_genome?, Assmbly_atypical?, Assembly_atypical_warning,
+           Assembly_from_metagenome?, Linked_assembly
+Internal accession helpers: prefix, suffix
+
+1. OUTPUT FILES
+---------------
+All_raw_metadata_<timestamp>.tsv : Flattened metadata before removal of
+    redundant assembly records and subsequent normalization. Includes some
+    rule-derived flags created during extraction; not a byte-for-byte JSON copy.
+Allmetadata_<timestamp>.tsv : Non-redundant, normalized metadata, including
+    bgMetaMiner-derived columns and retained NCBI-derived attributes.
+
+2. NORMALIZED GEOGRAPHICAL METADATA [bgMetaMiner-derived]
+--------------------------------------------------------
+Input: geo_loc_name. Values are obtained from the local lookup database or
+resolved using geographic matching/geocoding. Unresolved fields may be blank.
+
+country_name                    : Standard country name.
+country_common_name             : Common country name, or standard name when unavailable.
+country_three_lettered_name      : ISO 3166-1 alpha-3 country code (e.g. IND).
+state_name                      : Identified administrative subdivision name.
+state_code                      : ISO 3166-2 subdivision code when resolved (e.g. IN-MH).
+
+3. ISOLATION-SOURCE CLASSIFICATION [bgMetaMiner-derived]
+------------------------------------------------------
+Inputs: host, host_disease and isolation_source. Existing combinations are
+looked up in the local categorization database; unseen combinations are
+classified by the NLP model. These are locally defined categories, not NCBI
+Taxonomy identifiers or ontology terms.
+
+identified_host                 : L1; broad isolation context. Despite the historical
+                                  column name, this is not the taxonomic identity
+                                  of the biological host.
+source_category                 : L2; broader source subcategory within the framework.
+source                          : L3; finer source or contextual category.
+sample                          : L4; normalized specimen or sample-material category.
+identified_host_conf            : Confidence score paired with the L1 classification.
+source_category_conf            : Confidence score paired with the L2 classification.
+source_conf                     : Confidence score paired with the L3 classification.
+sample_conf                     : Confidence score paired with the L4 classification.
+
+Confidence scores for new predictions are returned by the model and rounded to
+four decimal places. Scores range from 0 to 1 and are not calibrated estimates
+of correctness. A low-confidence assignment may be replaced with Unknown by
+thresholding; Unknown may also be a class in the vocabulary.
+
+If an input BioSample attribute collides with a generated column name, the
+merge can append _x (input) and _y (categorization lookup) suffixes. In particular,
+source_y and sample_y are renamed to source and sample by the dashboard.
+Inspect suffixed headers before downstream analysis.
+
+4. OTHER NORMALIZED AND DERIVED FIELDS [bgMetaMiner-derived]
+----------------------------------------------------------
+Annotation_category             : Annotation grouping for visualization: GenBank,
+                                  NCBI RefSeq, No Annotation, or Others.
+Categorized_sequencing_technologies : Keyword-based grouping of assembly-level
+                                  Sequencing_Technology. Recognized categories include
+                                  Illumina, PacBio, Oxford Nanopore, MGI, Ion Torrent,
+                                  Sanger, Roche 454, SOLiD and GenoLab. Multiple matches
+                                  are joined with ' and '; unrecognized values are Unknown.
+                                  This is not an SRA experiment platform assignment.
+Submission_year                 : Year parsed from BioSample Submission_date.
+                                  This is not the sample collection year or necessarily
+                                  the assembly submission year.
+
+5. IDENTIFIERS, TAXONOMY AND PROJECT METADATA [NCBI-derived]
+---------------------------------------------------------
+Accession_ID                    : Genome assembly accession (GCA_ or GCF_).
+Organism                        : Organism name in the genome report.
+strain                          : Infraspecific strain name.
+Common_name                     : Organism common name, when available.
+Taxonomy_ID                     : NCBI taxonomy identifier of the sequenced organism.
+Owner/Submitter                 : Assembly submitter.
+Bioproject_ID                   : BioProject accession associated with the assembly.
+Bioproject_parentID             : First parent accession in the retrieved project lineage.
+Bioproject_title                : Title of the first project in the retrieved lineage.
+Biosample_ID                    : Associated BioSample accession.
+Biosample_title                 : BioSample description title.
+Current_accession               : Current assembly accession reported by NCBI.
+Paired_assembly_accession        : Paired assembly accession reported by NCBI.
+Source_Database                 : Assembly source database.
+
+6. BIOSAMPLE METADATA [NCBI-derived]
+-----------------------------------
+Model                           : First BioSample model/checklist name.
+IFSAC_category                  : IFSAC category if supplied in the BioSample report.
+Owner                           : BioSample owner name.
+Owner_contact                   : First BioSample contact entry, if available.
+Submission_date                 : BioSample submission date/time.
+Last_update_date                : BioSample last-update date/time.
+Release_date                    : BioSample release date/time.
+
+Variable BioSample attributes (examples, when supplied):
+All examples below originate from the name/value pairs in
+assembly_info.biosample.attributes[]. They are not inferred by bgMetaMiner.
+The actual names and availability depend on the input reports.
+
+Sample identity and provenance
+  isolate                       : Identifier or designation of the isolate.
+  strain                        : Strain designation supplied as an attribute.
+  sample_name                   : Sample name or identifier.
+  culture_collection            : Culture collection identifier.
+  collected_by                  : Person or institution responsible for sampling.
+  biomaterial_provider          : Source laboratory or provider of the material.
+  collection_date               : Reported date of sample collection.
+  collection_method             : Method used to collect the sample.
+  collection_device             : Device or container used for sampling.
+  isolation_source              : Reported source of the biological material.
+
+Host and clinical characteristics
+  host                          : Reported host description.
+  host_taxid                    : NCBI taxonomy identifier of the reported host.
+  host_disease                  : Reported host disease or health-related description.
+  host_age                      : Age of the host at sampling.
+  host_sex                      : Reported sex of the host.
+  age                           : Age of the sampled organism or subject.
+  sex                           : Reported sex of the sampled organism or subject.
+  tissue                        : Tissue from which the sample originated.
+  body_site                     : Anatomical sampling site.
+  dev_stage                     : Developmental stage.
+  breed                         : Animal breed.
+  cultivar                      : Cultivated plant variety.
+  host_diet                     : Reported host diet.
+
+Geography and environmental characteristics
+  geo_loc_name                  : Reported geographic location.
+  lat_lon                       : Reported latitude and longitude.
+  altitude                      : Altitude of the sampling location.
+  depth                         : Depth at which the sample was collected.
+  elevation                     : Elevation of the sampling location.
+  env_broad_scale               : Broad environmental context.
+  env_local_scale               : Local environmental context.
+  env_medium                    : Material or medium surrounding the sample.
+  temp                          : Reported environmental temperature.
+  salinity                      : Reported salinity.
+  ph                            : Reported pH.
+  ecotype                       : Ecotype designation.
+
+Microbial characterization and study context
+  serotype                      : Reported antigenic type.
+  serovar                       : Reported serological variant.
+  genotype                      : Reported genetic designation.
+  disease                       : Disease associated with the sample, if supplied.
+  sample_type                   : Sample type as supplied by the submitter.
+  treatment                     : Reported treatment or experimental exposure.
+  clone                         : Clone or subculture designation.
+
+These names are illustrative, including commonly used harmonized names and
+possible submitter-specific attributes; the software uses the actual name
+provided in each input record, not a predefined list or synonym mapping.
+For additional attribute definitions, see NCBI BioSample Attributes:
+https://www.ncbi.nlm.nih.gov/biosample/docs/attributes/
+
+Additional BioSample attributes are dynamically extracted using their original
+attribute names and values. Their full list cannot be fixed in advance; consult
+the input BioSample report for the meaning of dataset-specific attributes.
+An absent geo_loc_name, host, host_disease or isolation_source column can be
+created as an empty field by the normalization pipeline. Model and the three
+isolation-source inputs are lowercased during normalization. Original supplied
+values can be consulted in the raw TSV or source JSON.
+
+7. ASSEMBLY METADATA AND STATISTICS [NCBI-derived]
+-------------------------------------------------
+NCBI field paths below are relative to each genome report (reports[i] in
+wrapped JSON, or an individual report in JSONL). Paths use the snake_case
+keys in utils.py; the extractor also attempts equivalent camelCase keys.
+Indices [0] and [1] refer to the first and second entries, respectively.
+
+Sequencing_Technology           : Assembly-level sequencing technology description.
+                                  NCBI field: assembly_info.sequencing_tech
+
+Assembly_release_date           : Assembly release date.
+                                  NCBI field: assembly_info.release_date
+
+Assembly_name                   : Assembly name.
+                                  NCBI field: assembly_info.assembly_name
+
+Assembly_level                  : Reported assembly level (e.g. contig, scaffold, chromosome).
+                                  NCBI field: assembly_info.assembly_level
+
+Assembly_method                 : Reported assembly method or software.
+                                  NCBI field: assembly_info.assembly_method
+
+Assembly_status                 : Reported assembly record status.
+                                  NCBI field: assembly_info.assembly_status
+
+Assembly_type                   : Reported assembly type.
+                                  NCBI field: assembly_info.assembly_type
+
+Total_chromosomes               : Reported number of chromosomes.
+                                  NCBI field: assembly_stats.total_number_of_chromosomes
+
+Total_length                    : Total assembly sequence length (bp).
+                                  NCBI field: assembly_stats.total_sequence_length
+
+Contig_count                    : Number of contigs.
+                                  NCBI field: assembly_stats.number_of_contigs
+
+Contig_L50                      : Number of largest contigs needed to span 50% of assembly.
+                                  NCBI field: assembly_stats.contig_l50
+
+Contig_N50                      : Contig length at the 50% cumulative length point (bp).
+                                  NCBI field: assembly_stats.contig_n50
+
+Coverage_Depth                  : Reported genome coverage (fold coverage).
+                                  NCBI field: assembly_stats.genome_coverage
+
+Scaffold_count                  : Number of scaffolds.
+                                  NCBI field: assembly_stats.number_of_scaffolds
+
+Scaffold_L50                    : Number of largest scaffolds needed to span 50% of assembly.
+                                  NCBI field: assembly_stats.scaffold_l50
+
+Scaffold_N50                    : Scaffold length at the 50% cumulative length point (bp).
+                                  NCBI field: assembly_stats.scaffold_n50
+
+Total_ungapped_length           : Total ungapped sequence length (bp).
+                                  NCBI field: assembly_stats.total_ungapped_length
+
+Total_component_sequences       : Number of component sequences.
+                                  NCBI field: assembly_stats.number_of_component_sequences
+
+GC_Percent                      : Reported GC percentage.
+                                  NCBI field: assembly_stats.gc_percent
+
+GC_Count                        : Reported GC base count.
+                                  NCBI field: assembly_stats.gc_count
+
+Number_of_organelles            : Number of organelles reported for the assembly.
+                                  NCBI field: assembly_info.number_of_organelles
+
+Organelle1                      : Description of first organelle entry.
+                                  NCBI field: organelle_info[0].description
+
+Organelle1_Sequence_Length      : Total sequence length of first organelle (bp).
+                                  NCBI field: organelle_info[0].total_seq_length
+
+Organelle2                      : Description of second organelle entry.
+                                  NCBI field: organelle_info[1].description
+
+Organelle2_Sequence_Length      : Total sequence length of second organelle (bp).
+                                  NCBI field: organelle_info[1].total_seq_length
+
+Linked_assembly_accession_ID    : Accession of first linked assembly, if available.
+                                  NCBI field: assembly_info.linked_assemblies[0].linked_assembly
+
+Linked_assembly_type            : Type of first linked assembly.
+                                  NCBI field: assembly_info.linked_assemblies[0].assembly_type
+
+Coverage_Depth is converted to numeric values during normalization where the
+conversion succeeds. Assembly metrics are extracted from NCBI, not recomputed
+from sequence files by bgMetaMiner.
+
+8. RULE-DERIVED ASSEMBLY AND ANNOTATION FLAGS [bgMetaMiner-derived from NCBI]
+--------------------------------------------------------------------------
+Reference_genome?               : Yes if the RefSeq category is 'reference genome'.
+Assmbly_atypical?               : Yes if an atypical assembly field is present/non-empty.
+                                  The spelling 'Assmbly' is the existing output header.
+Assembly_atypical_warning       : First reported atypical warning, or NA when no atypical field.
+Assembly_from_metagenome?        : Yes when the assembly genome notes contain 'metagenome'.
+                                  This is a text-based flag, not independent MAG validation.
+Linked_assembly                 : yes/no, based on presence of a first linked assembly accession.
+Annotation_available?           : Yes/No based on presence of annotation_info.
+Annotation_from                 : Annotation-source label derived from provider and paired
+                                  accessions, with a correction during redundancy removal.
+
+These flags summarize the available report and should not be interpreted as
+independently verified biological assertions. Missing metadata can produce a
+negative/default flag under the current extraction rules.
+
+9. ANNOTATION METADATA [NCBI-derived]
+-------------------------------------
+Annotation_method               : Reported annotation method.
+Annotation_name                 : Annotation name.
+Annotation_pipeline             : Annotation pipeline.
+Annotation_provider             : Annotation provider as reported by NCBI.
+Annotation_version              : Annotation release version.
+Annotation_ReleaseDate          : Annotation release date.
+Annotation_status               : Annotation status.
+Annotation_software_version     : Annotation software version.
+Total_genes                     : Total annotated gene count.
+Protein-coding_genes            : Protein-coding gene count.
+Non-coding_genes                : Non-coding gene count.
+Pseudogenes                     : Pseudogene count.
+other                           : Other gene count in the annotation statistics.
+
+10. BUSCO STATISTICS [NCBI-derived; conditional]
+----------------------------------------------
+Complete_buscos                 : Reported complete BUSCO value.
+Single-copy_buscos              : Reported single-copy BUSCO value.
+Duplicated_buscos               : Reported duplicated BUSCO value.
+Fragmented_buscos               : Reported fragmented BUSCO value.
+Missing_buscos                  : Reported missing BUSCO value.
+Total_buscos                    : Total number of BUSCO markers considered.
+BUSCO_lineage                   : BUSCO lineage dataset.
+BUSCO_version                   : BUSCO software version.
+
+Values are retained in the representation supplied by the NCBI report.
+These columns are extracted only when annotation_info.busco is available.
+
+11. AVERAGE NUCLEOTIDE IDENTITY (ANI) [NCBI-derived; conditional]
+---------------------------------------------------------------
+ANI_best_match_score                        : ANI reported for the best match.
+ANI_best_matched_assembly                    : Best-matching assembly accession.
+ANI_best_matched_assembly's_coverage         : Assembly coverage for the best ANI match.
+ANI_best_match_category                      : Reported category of the best ANI match.
+ANI_best_matched_Organism                    : Organism name of best match.
+ANI_best_match_type_assembly's_coverage      : Type assembly coverage for best ANI match.
+submitted_ANI_score                          : ANI reported for the submitted match.
+submitted_ANI's_matched_assembly             : Submitted match assembly accession.
+submitted_ANI's_matched_assembly's_coverage  : Assembly coverage for submitted ANI match.
+submitted_ANI_category                       : Category of the submitted match.
+submitted_ANI's_matched_Organism             : Organism name of submitted match.
+submitted_ANI's_type_assembly's_coverage     : Type assembly coverage for submitted match.
+ANI_match_status                             : Reported ANI match status.
+ANI_comment                                  : NCBI ANI-related comment.
+Taxonomy_check_status                        : NCBI taxonomy check status.
+
+These values originate from the average_nucleotide_identity section of the
+input report. bgMetaMiner does not calculate ANI from genome sequences.
+
+12. CHECKM STATISTICS [NCBI-derived; conditional]
+------------------------------------------------
+CheckM_completeness             : Reported CheckM completeness.
+CheckM_contamination            : Reported CheckM contamination.
+CheckM_completeness_percentile  : Reported completeness percentile.
+CheckM_markerset                : CheckM marker set used.
+CheckM_markerset_rank/level     : Taxonomic rank/level of the marker set.
+CheckM_version                  : CheckM version.
+
+These columns originate from checkm_info and are included when available.
+
+13. INTERNAL ACCESSION HELPERS [bgMetaMiner-derived]
+----------------------------------------------------
+prefix                          : Assembly accession prefix, e.g. GCA or GCF.
+suffix                          : Remaining accession string, including version where present.
+
+These helpers are generated during accession-based redundancy removal.
+They are not biological metadata and can generally be ignored for analysis.
+
+14. INTERPRETING AND USING THE OUTPUT
+------------------------------------
+- The large number of columns reflects the union of metadata fields supplied
+  across input genome reports. Most columns are not predictions.
+- Use the normalized geographical and isolation-source fields for consistent
+  filtering, and consult the original metadata for contextual verification.
+- The dashboard may convert some fields to numeric or string representations
+  for filtering and visualization. This does not create new measurements.
