@@ -103,7 +103,7 @@ conda env create -f bgmetaminer_environment_conda.yml
 Activate it:
 
 ```bash
-conda activate metaminer
+conda activate bgmetaminer
 ```
 
 #### Python/pip:
