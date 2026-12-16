@@ -314,7 +314,7 @@ If you encounter a bug, unexpected normalization, installation problem, or have 
 
 # License
 
-Please refer to the [`LICENSE`](https://github.com/prekijpatel/bgMetaMiner/blob/main/LICENSE) and accompanying repository files for the terms governing use and redistribution of bgMetaMiner.
+bgMetaMiner can be used freely under GNU Affero General Public License v3.0. However, any commercial use of the software/model needs to be consented with author. 
 
 ---
 
