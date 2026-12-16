@@ -107,7 +107,7 @@ conda activate metaminer
 ```
 
 #### Python/pip:
-For this, it is recommended to have python version `3.11.15`.
+For this, it is recommended to have python version `3.11`.
 
 The archive contains an `pip_requirements.txt` with the tested versions of the required dependencies.
 
