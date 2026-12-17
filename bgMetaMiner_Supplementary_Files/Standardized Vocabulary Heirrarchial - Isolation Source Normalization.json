@@ -1,0 +1,4268 @@
+{
+  "Animal-associated": {
+    "Aquatic": {
+      "Amphibian": [
+        "Abdominal",
+        "Feces",
+        "Uncategorized Fluid",
+        "Unknown"
+      ],
+      "Amphipod": [
+        "Hemolymph",
+        "Intestinal",
+        "Unknown"
+      ],
+      "Aquaculture": [
+        "Aquacultured",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Respiratory Samples",
+        "Whole Animal"
+      ],
+      "Aquatic": [
+        "Respiratory Samples"
+      ],
+      "Barnacle": [
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Beluga Whale": [
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Bivalves": [
+        "Aquacultured",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Eggs",
+        "Feces",
+        "Fish Market",
+        "Hemolymph",
+        "Intestinal",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Shell",
+        "Swab",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Brine Shrimp": [
+        "Intestinal",
+        "Unknown"
+      ],
+      "Brittle Star": [
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Bryozoan": [
+        "Tissues",
+        "Unknown"
+      ],
+      "Chiton": [
+        "Unknown"
+      ],
+      "Ciliates": [
+        "Whole Animal"
+      ],
+      "Comb Jelly": [
+        "Unknown"
+      ],
+      "Copepod": [
+        "Unknown"
+      ],
+      "Corals & Sponges": [
+        "Breeding Environment Water",
+        "Feces",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Mucus",
+        "Respiratory Samples",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Crab": [
+        "Aquacultured",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Hemolymph",
+        "Intestinal",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Shell",
+        "Skin",
+        "Unknown"
+      ],
+      "Crayfish": [
+        "Intestinal",
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Crinoid": [
+        "Unknown"
+      ],
+      "Cuttlefish": [
+        "Unknown"
+      ],
+      "Demosponges": [
+        "Tissues",
+        "Unknown"
+      ],
+      "Dolphin": [
+        "Blood",
+        "Blowhole",
+        "Feces",
+        "Lymph Node",
+        "Meat/Organ",
+        "Milk",
+        "Pericardial",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Echinoderm": [
+        "Unknown"
+      ],
+      "Fireworm": [
+        "Unknown"
+      ],
+      "Fish": [
+        "Abdominal",
+        "Aquacultured",
+        "Blood",
+        "Bone",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Coelomic Cavity",
+        "Eggs",
+        "Feces",
+        "Fish Market",
+        "Industrial Processing Unit",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Mucus",
+        "Ocular",
+        "Pericardial",
+        "Pus",
+        "Respiratory Samples",
+        "Seawater",
+        "Seminal Fluid",
+        "Skin",
+        "Spleen",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Whole Animal",
+        "Wound Swab"
+      ],
+      "Flatworm": [
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Fur Seal": [
+        "Feces",
+        "Swab"
+      ],
+      "Hydroid": [
+        "Tissues",
+        "Unknown"
+      ],
+      "Isopod": [
+        "Intestinal",
+        "Unknown"
+      ],
+      "Jellyfish": [
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Krill": [
+        "Meat/Organ",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Lobster": [
+        "Eggs",
+        "Meat/Organ",
+        "Shell",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Manatee": [
+        "Feces",
+        "Lymph Node",
+        "Meat/Organ",
+        "Skin",
+        "Unknown"
+      ],
+      "Mantis Shrimp": [
+        "Meat/Organ",
+        "Whole Animal"
+      ],
+      "Marine": [
+        "Fish Market",
+        "Industrial Processing Unit",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Respiratory Samples",
+        "Shell",
+        "Swab",
+        "Unknown"
+      ],
+      "Nematode": [
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Octopus": [
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Orca": [
+        "Feces"
+      ],
+      "Others": [
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Intestinal",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Placozoan": [
+        "Unknown"
+      ],
+      "Polychaeta": [
+        "Unknown"
+      ],
+      "Porpoise": [
+        "Blowhole",
+        "Feces",
+        "Genital",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Unknown",
+        "Uterine"
+      ],
+      "Protist": [
+        "Breeding Environment Water",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Ready-to-Eat / Processed Foods": [
+        "Meat/Organ"
+      ],
+      "Riftia": [
+        "Tissues"
+      ],
+      "Rotifer": [
+        "Unknown"
+      ],
+      "Sea Anemone": [
+        "Unknown"
+      ],
+      "Sea Cucumber": [
+        "Aquacultured",
+        "Breeding Environment Soil",
+        "Breeding/Hospital Environment Sample",
+        "Eggs",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Skin",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Sea Lion": [
+        "Abdominal",
+        "Cervical/Vaginal",
+        "Feces",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Ocular",
+        "Oral",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Unknown"
+      ],
+      "Sea Otter": [
+        "Blood",
+        "Feces",
+        "Genital",
+        "Intestinal",
+        "Placental",
+        "Unknown"
+      ],
+      "Sea Slug": [
+        "Eggs",
+        "Intestinal",
+        "Swab",
+        "Unknown"
+      ],
+      "Sea Snail": [
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Sea Sparkle": [
+        "Whole Animal"
+      ],
+      "Sea Spider": [
+        "Unknown"
+      ],
+      "Sea Urchin": [
+        "Coelomic Cavity",
+        "Eggs",
+        "Intestinal",
+        "Meat/Organ",
+        "Tissues",
+        "Unknown"
+      ],
+      "Seal": [
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Cervical/Vaginal",
+        "Feces",
+        "Genital",
+        "Intestinal",
+        "Meat/Organ",
+        "Oral",
+        "Penile/Prostatic",
+        "Pericardial",
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Shark": [
+        "Bile",
+        "Breeding Environment Water",
+        "Ear",
+        "Eggs",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Skin",
+        "Unknown"
+      ],
+      "Shellfish": [
+        "Aquacultured",
+        "Breeding Environment Water",
+        "Meat/Organ",
+        "Shell",
+        "Unknown"
+      ],
+      "Shrimp": [
+        "Aquacultured",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Fish Market",
+        "Hemolymph",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Respiratory Samples",
+        "Shell",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Snail": [
+        "Aquacultured",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Shell",
+        "Tissues",
+        "Unknown"
+      ],
+      "Squid": [
+        "Accessory Gland",
+        "Eggs",
+        "Intestinal",
+        "Meat/Organ",
+        "Ocular",
+        "Tissues",
+        "Unknown"
+      ],
+      "Starfish": [
+        "Tissues",
+        "Unknown"
+      ],
+      "Tunicate": [
+        "Hemolymph",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Tissues",
+        "Unknown"
+      ],
+      "Turtle": [
+        "Breeding Environment Water",
+        "Feces",
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Unknown": [
+        "Unknown"
+      ],
+      "Walrus": [
+        "Meat/Organ",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Water Flea": [
+        "Intestinal",
+        "Tissues",
+        "Whole Animal"
+      ],
+      "Whale": [
+        "Blowhole",
+        "Bone",
+        "Feces",
+        "Lymph Node",
+        "Meat/Organ",
+        "Skin",
+        "Tissues",
+        "Unknown"
+      ],
+      "Worm": [
+        "Intestinal",
+        "Meat/Organ",
+        "Tissues",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Zooplankton": [
+        "Whole Animal"
+      ]
+    },
+    "Arachnid": {
+      "Miscellaneous": [
+        "Blood",
+        "Eggs",
+        "Hemolymph",
+        "Insect larva/Nymph",
+        "Intestinal",
+        "Meat/Organ",
+        "Saliva",
+        "Tissues",
+        "Unknown",
+        "Whole Animal"
+      ]
+    },
+    "Companion": {
+      "Canine": [
+        "Abdominal",
+        "Anal Gland",
+        "Ancient",
+        "Bile",
+        "Bladder",
+        "Blood",
+        "Bone",
+        "Breeding/Hospital Environment Sample",
+        "Cartilage",
+        "Catheter",
+        "Cerebrospinal Fluid",
+        "Cervical/Vaginal",
+        "Coelomic Cavity",
+        "Cyst",
+        "Draining Tract",
+        "Ear",
+        "Feces",
+        "Fetus",
+        "Fistula",
+        "Genital",
+        "Hair",
+        "Implant",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Nail/Nail-like",
+        "Ocular",
+        "Oral",
+        "Penile/Prostatic",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Scab",
+        "Semen",
+        "Skin",
+        "Sputum",
+        "Stomach",
+        "Stones",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Feline": [
+        "Abdominal",
+        "Adrenal Gland",
+        "Anal Gland",
+        "Bile",
+        "Bladder",
+        "Blood",
+        "Bone",
+        "Breeding/Hospital Environment Sample",
+        "Cartilage",
+        "Catheter",
+        "Cervical/Vaginal",
+        "Coelomic Cavity",
+        "Draining Tract",
+        "Ear",
+        "Feces",
+        "Fistula",
+        "Hair",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Milk",
+        "Mucus",
+        "Nail/Nail-like",
+        "Ocular",
+        "Oral",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Ferret": [
+        "Stomach"
+      ],
+      "Guinea Pig": [
+        "Blood",
+        "Feces",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Respiratory Samples",
+        "Swab",
+        "Unknown",
+        "Urine"
+      ],
+      "Mustelidae": [
+        "Abdominal",
+        "Feces",
+        "Respiratory Samples",
+        "Stomach",
+        "Unknown"
+      ],
+      "Others": [
+        "Breeding/Hospital Environment Sample",
+        "Feces",
+        "Unknown"
+      ],
+      "Rabbit": [
+        "Abdominal",
+        "Ear",
+        "Meat/Organ",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Swab",
+        "Tear Fluid",
+        "Unknown",
+        "Uterine"
+      ],
+      "Rodent": [
+        "Blood",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Oral",
+        "Skin",
+        "Stomach",
+        "Unknown"
+      ]
+    },
+    "Insects": {
+      "Miscellaneous": [
+        "Abdominal",
+        "Accessory Gland",
+        "Antennae",
+        "Bacteriome",
+        "Blood",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Eggs",
+        "Exoskeleton",
+        "Feces",
+        "Head",
+        "Hemolymph",
+        "Insect Body",
+        "Insect Larva/Nymph",
+        "Insect Pupa",
+        "Insect larva/Nymph",
+        "Insects as Food",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Nest",
+        "Saliva",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Whole Animal"
+      ]
+    },
+    "Livestock": {
+      "Alpaca": [
+        "Feces"
+      ],
+      "Bovine": [
+        "Abdominal",
+        "Bile",
+        "Blood",
+        "Body Fluid",
+        "Bone",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Cerebrospinal Fluid",
+        "Cervical/Vaginal",
+        "Ear",
+        "Feces",
+        "Fetus",
+        "Genital",
+        "Horn",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Ocular",
+        "Others",
+        "Penile/Prostatic",
+        "Pericardial",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Semen",
+        "Skin",
+        "Slaughterhouse",
+        "Stomach",
+        "Swab",
+        "Synovial Fluid",
+        "Tear Fluid",
+        "Tissues",
+        "Umbilical Cord",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab",
+        "milk"
+      ],
+      "Camelid": [
+        "Blood",
+        "Breeding/Hospital Environment Sample",
+        "Ear",
+        "Feces",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Ocular",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Unknown",
+        "Uterine",
+        "Whole Animal",
+        "Wound Swab"
+      ],
+      "Canine": [
+        "Feces",
+        "Tissues"
+      ],
+      "Caribou": [
+        "Feces",
+        "Unknown"
+      ],
+      "Dips, Spreads & Sauces": [
+        "Meat/Organ"
+      ],
+      "Equine": [
+        "Abdominal",
+        "Bile",
+        "Bladder",
+        "Blood",
+        "Bone",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Cartilage",
+        "Cerebrospinal Fluid",
+        "Cervical/Vaginal",
+        "Draining Tract",
+        "Ear",
+        "Feces",
+        "Fetus",
+        "Fistula",
+        "Genital",
+        "Guttural Pouch",
+        "Hair",
+        "Implant",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Nail/Nail-like",
+        "Ocular",
+        "Penile/Prostatic",
+        "Pericardial",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Semen",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Umbilical Cord",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Fish": [
+        "Meat/Organ"
+      ],
+      "Goat": [
+        "Abdominal",
+        "Bile",
+        "Blood",
+        "Breeding Environment Soil",
+        "Breeding/Hospital Environment Sample",
+        "Cervical/Vaginal",
+        "Ear",
+        "Feces",
+        "Fetus",
+        "Hair",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Ocular",
+        "Penile/Prostatic",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Livestock Breeding Environment/Equipments": [
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Feces",
+        "Incubator",
+        "Unknown"
+      ],
+      "Llama": [
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Respiratory Samples"
+      ],
+      "Marine": [
+        "Meat/Organ"
+      ],
+      "Miscellaneous Birds": [
+        "Breeding/Hospital Environment Sample",
+        "Unknown"
+      ],
+      "Others": [
+        "Blood",
+        "Bone",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Ear",
+        "Eggs",
+        "Feces",
+        "Industrial Processing Unit",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Respiratory Samples",
+        "Skin",
+        "Slaughterhouse",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Unknown"
+      ],
+      "Ovine": [
+        "Abdominal",
+        "Bile",
+        "Blood",
+        "Bone",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Cerebrospinal Fluid",
+        "Cervical/Vaginal",
+        "Ear",
+        "Feces",
+        "Fetus",
+        "Genital",
+        "Hair",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Ocular",
+        "Pericardial",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Semen",
+        "Skin",
+        "Slaughterhouse",
+        "Stomach",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Whole Animal"
+      ],
+      "Porcine": [
+        "Abdominal",
+        "Bile",
+        "Bladder",
+        "Blood",
+        "Bone",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Cerebrospinal Fluid",
+        "Cervical/Vaginal",
+        "Ear",
+        "Feces",
+        "Fetus",
+        "Genital",
+        "Industrial Processing Unit",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Ocular",
+        "Penile/Prostatic",
+        "Pericardial",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Semen",
+        "Skin",
+        "Slaughterhouse",
+        "Sputum",
+        "Stomach",
+        "Stones",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Poultry": [
+        "Abdominal",
+        "Bile",
+        "Blood",
+        "Bone",
+        "Breeding Environment Soil",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Ceolomic Cavity",
+        "Cervical/Vaginal",
+        "Coelomic Cavity",
+        "Eggs",
+        "Feathers",
+        "Feces",
+        "Genital",
+        "Industrial Processing Unit",
+        "Insect Body",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Ocular",
+        "Penile/Prostatic",
+        "Pericardial",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Semen",
+        "Skin",
+        "Slaughterhouse",
+        "Stomach",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Uterine",
+        "Whole Animal",
+        "Wound Swab"
+      ],
+      "Rabbit": [
+        "Breeding/Hospital Environment Sample",
+        "Cervical/Vaginal",
+        "Ear",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Unknown": [
+        "Breeding/Hospital Environment Sample"
+      ],
+      "Yak": [
+        "Breeding Environment Water",
+        "Feces",
+        "Fetus",
+        "Intestinal",
+        "Meat/Organ",
+        "Milk",
+        "Respiratory Samples",
+        "Unknown",
+        "Uterine"
+      ]
+    },
+    "Myriapod": {
+      "Miscellaneous": [
+        "Feces",
+        "Intestinal",
+        "Saliva",
+        "Unknown"
+      ]
+    },
+    "Nematode": {
+      "Miscellaneous": [
+        "Breeding Environment Soil",
+        "Hemolymph",
+        "Insect larva/Nymph",
+        "Intestinal",
+        "Unknown",
+        "Whole Animal"
+      ]
+    },
+    "Others": {
+      "Miscellaneous Birds": [
+        "Feces",
+        "Meat/Organ"
+      ],
+      "Others": [
+        "Breeding/Hospital Environment Sample",
+        "Eggs",
+        "Feathers",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Respiratory Samples",
+        "Skin",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Urine",
+        "Wound Swab"
+      ]
+    },
+    "Springtail": {
+      "Miscellaneous": [
+        "Intestinal",
+        "Unknown"
+      ]
+    },
+    "Tardigrade": {
+      "Miscellaneous": [
+        "Unknown"
+      ]
+    },
+    "Unknown": {
+      "Bivalves": [
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Others": [
+        "Swab"
+      ],
+      "Unknown": [
+        "Breeding/Hospital Environment Sample",
+        "Unknown"
+      ]
+    },
+    "Wild": {
+      "Aardvark": [
+        "Unknown"
+      ],
+      "Anteater": [
+        "Breeding/Hospital Environment Sample",
+        "Feces",
+        "Unknown"
+      ],
+      "Antelope": [
+        "Bone",
+        "Breeding Environment Soil",
+        "Ear",
+        "Feces",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Pus",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Ape": [
+        "Feces",
+        "Stomach",
+        "Unknown"
+      ],
+      "Arachnid": [
+        "Nest",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Armadillo": [
+        "Feces",
+        "Ocular",
+        "Saliva",
+        "Unknown"
+      ],
+      "Bat": [
+        "Blood",
+        "Breeding Environment Water",
+        "Feces",
+        "Placental",
+        "Respiratory Samples",
+        "Saliva",
+        "Skin",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Whole Animal",
+        "Wound Swab"
+      ],
+      "Bear": [
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Oral",
+        "Respiratory Samples",
+        "Saliva",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Caracal": [
+        "Feces"
+      ],
+      "Cheetah": [
+        "Intestinal",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Saliva",
+        "Tissues",
+        "Unknown",
+        "oral"
+      ],
+      "Chimpanzee": [
+        "Bone",
+        "Feces",
+        "Meat/Organ",
+        "Oral",
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Civet": [
+        "Feces",
+        "Unknown"
+      ],
+      "Cougar": [
+        "Feces",
+        "Intestinal",
+        "Unknown"
+      ],
+      "Coyote": [
+        "Blood",
+        "Feces",
+        "Intestinal",
+        "Unknown"
+      ],
+      "Crustacean": [
+        "Intestinal",
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Deer": [
+        "Abdominal",
+        "Blood",
+        "Bone",
+        "Breeding/Hospital Environment Sample",
+        "Ear",
+        "Feces",
+        "Fetus",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Stomach",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Whole Animal",
+        "Wound Swab"
+      ],
+      "Earthworm": [
+        "Exoskeleton",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Elephant": [
+        "Cervical/Vaginal",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Pus",
+        "Respiratory Samples",
+        "Tissues",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "oral"
+      ],
+      "Equine": [
+        "Blood",
+        "Feces"
+      ],
+      "Felidae": [
+        "Blood",
+        "Cervical/Vaginal",
+        "Ear",
+        "Feces",
+        "Respiratory Samples",
+        "Stomach",
+        "Tissues",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Feline": [
+        "Feces"
+      ],
+      "Fox": [
+        "Blood",
+        "Feces",
+        "Fetus",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Stomach",
+        "Unknown",
+        "Urine"
+      ],
+      "Frog/Toad": [
+        "Abdominal",
+        "Breeding Environment Water",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Pus",
+        "Skin",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Whole Animal"
+      ],
+      "Giraffe": [
+        "Feces",
+        "Unknown"
+      ],
+      "Gorilla": [
+        "Feces",
+        "Oral",
+        "Saliva",
+        "Swab",
+        "Unknown"
+      ],
+      "Hare": [
+        "Bone",
+        "Feces",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Tissues",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Hedgehog": [
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Skin",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Hippopotamus": [
+        "Feces",
+        "Meat/Organ"
+      ],
+      "Hyena": [
+        "Unknown"
+      ],
+      "Hyrax": [
+        "Oral",
+        "Unknown"
+      ],
+      "Jackal": [
+        "Feces"
+      ],
+      "Jaguar": [
+        "Feces"
+      ],
+      "Kangaroo": [
+        "Blood",
+        "Breeding Environment Soil",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Tissues",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Koala": [
+        "Ear",
+        "Feces",
+        "Oral",
+        "Pus",
+        "Respiratory Samples",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Leech": [
+        "Intestinal",
+        "Mucus",
+        "Tissues",
+        "Unknown"
+      ],
+      "Leopard": [
+        "Feces",
+        "Unknown"
+      ],
+      "Lion": [
+        "Feces",
+        "Intestinal",
+        "Oral",
+        "Respiratory Samples",
+        "Stomach",
+        "Swab",
+        "Unknown"
+      ],
+      "Lizard": [
+        "Blood",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Pus",
+        "Respiratory Samples",
+        "Swab",
+        "Unknown"
+      ],
+      "Lynx": [
+        "Feces",
+        "Unknown"
+      ],
+      "Mammoth": [
+        "Intestinal"
+      ],
+      "Marsupial": [
+        "Feces",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Oral",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Tissues",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Meercat": [
+        "Breeding Environment Soil"
+      ],
+      "Miscellaneous Birds": [
+        "Abdominal",
+        "Blood",
+        "Breeding/Hospital Environment Sample",
+        "Cervical/Vaginal",
+        "Coelomic Cavity",
+        "Eggs",
+        "Feathers",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Nest",
+        "Ocular",
+        "Oral",
+        "Pericardial",
+        "Preen Gland",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Uropygial Gland",
+        "Whole Animal",
+        "Wound Swab"
+      ],
+      "Mongoose": [
+        "Feces",
+        "Meat/Organ",
+        "Saliva",
+        "Unknown"
+      ],
+      "Monkey": [
+        "Abdominal",
+        "Blood",
+        "Breeding/Hospital Environment Sample",
+        "Cervical/Vaginal",
+        "Feces",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Oral",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Monotreme": [
+        "Feces",
+        "Unknown"
+      ],
+      "Moose": [
+        "Feces",
+        "Intestinal",
+        "Unknown"
+      ],
+      "Murine": [
+        "Abdominal",
+        "Bile",
+        "Blood",
+        "Bone",
+        "Cervical/Vaginal",
+        "Ear",
+        "Feces",
+        "Fetus",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Milk",
+        "Ocular",
+        "Oral",
+        "Penile/Prostatic",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Mustelidae": [
+        "Blood",
+        "Feces",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Oral",
+        "Pus",
+        "Respiratory Samples",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Nematode": [
+        "Abdominal",
+        "Cyst",
+        "Tissues",
+        "Unknown"
+      ],
+      "Newt": [
+        "Skin",
+        "Unknown"
+      ],
+      "Ocelot": [
+        "Feces",
+        "Unknown"
+      ],
+      "Others": [
+        "Breeding/Hospital Environment Sample",
+        "Coprolite",
+        "Feces",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Others",
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Panda": [
+        "Feces",
+        "Intestinal",
+        "Milk",
+        "Unknown"
+      ],
+      "Pangolin": [
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Peccary": [
+        "Feces",
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Pika": [
+        "Feces",
+        "Intestinal",
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Porcine": [
+        "Feces",
+        "Swab",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Primate": [
+        "Cervical/Vaginal",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Placental",
+        "Respiratory Samples",
+        "Stomach",
+        "Unknown"
+      ],
+      "Procyonidae": [
+        "Blood",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Oral",
+        "Respiratory Samples",
+        "Swab",
+        "Tissues",
+        "Unknown"
+      ],
+      "Prosimian": [
+        "Feces",
+        "Oral",
+        "Respiratory Samples",
+        "Tissues",
+        "Unknown"
+      ],
+      "Rabbit": [
+        "Meat/Organ",
+        "Swab",
+        "Whole Animal"
+      ],
+      "Raccoon Dog": [
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Rat Kangaroo": [
+        "Oral",
+        "Respiratory Samples",
+        "Wound Swab"
+      ],
+      "Red Panda": [
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Oral",
+        "Unknown",
+        "Urine"
+      ],
+      "Reptile": [
+        "Abdominal",
+        "Blood",
+        "Breeding/Hospital Environment Sample",
+        "Coelomic Cavity",
+        "Eggs",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Ocular",
+        "Oral",
+        "Penile/Prostatic",
+        "Pericardial",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Skin",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Rhinoceros": [
+        "Bone",
+        "Cervical/Vaginal",
+        "Feces",
+        "Unknown"
+      ],
+      "Rodent": [
+        "Blood",
+        "Bone",
+        "Breeding/Hospital Environment Sample",
+        "Ear",
+        "Feces",
+        "Hair",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Oral",
+        "Respiratory Samples",
+        "Skin",
+        "Stomach",
+        "Stool",
+        "Swab",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Seal": [
+        "Ocular"
+      ],
+      "Serval": [
+        "Saliva",
+        "Unknown"
+      ],
+      "Shrew/Mole": [
+        "Blood",
+        "Intestinal",
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Skunk": [
+        "Unknown"
+      ],
+      "Sloth": [
+        "Blood",
+        "Feces"
+      ],
+      "Snake": [
+        "Abdominal",
+        "Bone",
+        "Breeding Environment Water",
+        "Breeding/Hospital Environment Sample",
+        "Eggs",
+        "Feces",
+        "Intestinal",
+        "Meat/Organ",
+        "Oral",
+        "Pus",
+        "Respiratory Samples",
+        "Skin",
+        "Stomach",
+        "Swab",
+        "Tissues",
+        "Unknown",
+        "Urine",
+        "Uterine"
+      ],
+      "Snow Leopard": [
+        "Breeding/Hospital Environment Sample",
+        "Intestinal",
+        "Meat/Organ",
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Squirrel": [
+        "Unknown"
+      ],
+      "Tapir": [
+        "Feces",
+        "Respiratory Samples",
+        "Saliva",
+        "Unknown"
+      ],
+      "Terrestrial/Other Mollusks": [
+        "Feces",
+        "Intestinal",
+        "Market",
+        "Meat/Organ",
+        "Unknown"
+      ],
+      "Tiger": [
+        "Breeding/Hospital Environment Sample",
+        "Feces",
+        "Meat/Organ",
+        "Oral",
+        "Respiratory Samples",
+        "Unknown",
+        "Urine"
+      ],
+      "Tree Shrew": [
+        "Feces"
+      ],
+      "Ungulate": [
+        "Feces",
+        "Tissues"
+      ],
+      "Unknown": [
+        "Unknown"
+      ],
+      "Wild Ass/Horse": [
+        "Feces",
+        "Ocular",
+        "Respiratory Samples",
+        "Skin",
+        "Unknown"
+      ],
+      "Wild Boar": [
+        "Blood",
+        "Feces",
+        "Intestinal",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Wild Sheep/Goat": [
+        "Blood",
+        "Ear",
+        "Feces",
+        "Meat/Organ",
+        "Oral",
+        "Respiratory Samples",
+        "Skin",
+        "Synovial Fluid",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown"
+      ],
+      "Wolf": [
+        "Breeding/Hospital Environment Sample",
+        "Feces",
+        "Intestinal",
+        "Oral",
+        "Respiratory Samples",
+        "Swab",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Zebra": [
+        "Blood",
+        "Bone",
+        "Breeding/Hospital Environment Sample",
+        "Feces",
+        "Meat/Organ",
+        "Metagenomic/Cecal",
+        "Unknown"
+      ]
+    }
+  },
+  "Environment-associated": {
+    "Air": {
+      "Air Filter": [
+        "Air Filter"
+      ],
+      "Bioaerosols": [
+        "Bioaerosols"
+      ],
+      "Dust And Pollutants": [
+        "Dust And Pollutants"
+      ],
+      "HVAC System": [
+        "HVAC System"
+      ],
+      "High Altitude Air": [
+        "High Altitude Air"
+      ],
+      "Indoor Air": [
+        "Indoor Air"
+      ],
+      "Lab Air": [
+        "Lab Air"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Outdoor Air": [
+        "Outdoor Air"
+      ],
+      "Stratosphere": [
+        "Stratosphere"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Biofouling": {
+      "Biofilm": [
+        "Biofilm"
+      ],
+      "Membranes": [
+        "Membranes"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Bioprocess and Wasterwater-related": {
+      "Activated Sludge": [
+        "Activated Sludge"
+      ],
+      "Anaerobic Digestate": [
+        "Anaerobic Digestate"
+      ],
+      "Anaerobic Reactor/Digestor": [
+        "Anaerobic Reactor/Digestor"
+      ],
+      "Biofilm": [
+        "Biofilm"
+      ],
+      "Biofilters": [
+        "Biofilters"
+      ],
+      "Biogas Plant": [
+        "Biogas Plant"
+      ],
+      "Biomass": [
+        "Biomass"
+      ],
+      "Bioreactor": [
+        "Bioreactor"
+      ],
+      "Contaminated Water": [
+        "Contaminated Water"
+      ],
+      "Groundwater": [
+        "Groundwater"
+      ],
+      "Industrial Effluent": [
+        "Industrial Effluent"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Products/Byproducts": [
+        "Products/Byproducts"
+      ],
+      "Raw Material": [
+        "Raw Material"
+      ],
+      "Reactor Contents": [
+        "Reactor Contents"
+      ],
+      "Reactor Sludge": [
+        "Reactor Sludge"
+      ],
+      "Riverwater": [
+        "Riverwater"
+      ],
+      "Unknown": [
+        "Unknown"
+      ],
+      "Wastewater": [
+        "Wastewater"
+      ],
+      "Wastewater Treatment Plant": [
+        "Wastewater Treatment Plant"
+      ]
+    },
+    "Composting Facilities": {
+      "Bioreactor": [
+        "Bioreactor"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Windrow": [
+        "Windrow"
+      ]
+    },
+    "Extreme Environments": {
+      "Acid mine drainage": [
+        "Acid mine drainage"
+      ],
+      "Alkaline Soil": [
+        "Alkaline Soil"
+      ],
+      "Alkaline soil": [
+        "Alkaline soil"
+      ],
+      "Antarctic/Arctic": [
+        "Antarctic/Arctic"
+      ],
+      "Cave-related": [
+        "Cave-related"
+      ],
+      "Cryconite": [
+        "Cryconite"
+      ],
+      "Deep cave": [
+        "Deep cave"
+      ],
+      "Deep sea": [
+        "Deep sea"
+      ],
+      "Deep subsurface": [
+        "Deep subsurface"
+      ],
+      "Desert": [
+        "Desert"
+      ],
+      "Extreme High-Tempereture": [
+        "Extreme High-Tempereture"
+      ],
+      "Extreme high altitude samples": [
+        "Extreme high altitude samples"
+      ],
+      "Fumarole": [
+        "Fumarole"
+      ],
+      "Glacial": [
+        "Glacial"
+      ],
+      "High radiation zone": [
+        "High radiation zone"
+      ],
+      "Hot Spring": [
+        "Hot Spring"
+      ],
+      "Hot spring": [
+        "Hot spring"
+      ],
+      "Hydrothermal vent": [
+        "Hydrothermal vent"
+      ],
+      "Hypersaline lake": [
+        "Hypersaline lake"
+      ],
+      "Ikaite Tower": [
+        "Ikaite Tower"
+      ],
+      "Methane Seeps": [
+        "Methane Seeps"
+      ],
+      "Mud Pots": [
+        "Mud Pots"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Permafrost": [
+        "Permafrost"
+      ],
+      "Sea Ice": [
+        "Sea Ice"
+      ],
+      "Soda lake": [
+        "Soda lake"
+      ],
+      "Stromatolite": [
+        "Stromatolite"
+      ],
+      "Submarine Ridge": [
+        "Submarine Ridge"
+      ],
+      "Tar pit": [
+        "Tar pit"
+      ],
+      "Thrombolite": [
+        "Thrombolite"
+      ],
+      "Unknown": [
+        "Unknown"
+      ],
+      "Volcano-related": [
+        "Volcano-related"
+      ]
+    },
+    "Food": {
+      "Animal Feed": [
+        "Animal Feed"
+      ],
+      "Animal Feed Processing Plant": [
+        "Animal Feed Processing Plant"
+      ],
+      "Baby Foods": [
+        "Baby Foods"
+      ],
+      "Bakery & Bread": [
+        "Bakery & Bread"
+      ],
+      "Canned Foods": [
+        "Canned Foods"
+      ],
+      "Chocolate-related": [
+        "Chocolate-related"
+      ],
+      "Contaminated Fruits": [
+        "Contaminated Fruits"
+      ],
+      "Contaminated Herbs/Spices": [
+        "Contaminated Herbs/Spices"
+      ],
+      "Contaminated Nuts": [
+        "Contaminated Nuts"
+      ],
+      "Contaminated Vegetables": [
+        "Contaminated Vegetables"
+      ],
+      "Cooked Cereals & Grains": [
+        "Cooked Cereals & Grains"
+      ],
+      "Cooking Place": [
+        "Cooking Place"
+      ],
+      "Dairy": [
+        "Dairy"
+      ],
+      "Desserts & Sweets": [
+        "Desserts & Sweets"
+      ],
+      "Dips, Spreads & Sauces": [
+        "Dips, Spreads & Sauces"
+      ],
+      "Egg-related Foods": [
+        "Egg-related Foods"
+      ],
+      "Fermented/Cultured Foods": [
+        "Fermented/Cultured Foods"
+      ],
+      "Food Processing Plant": [
+        "Food Processing Plant"
+      ],
+      "Frozen Foods": [
+        "Frozen Foods"
+      ],
+      "Fruit-derived Products": [
+        "Fruit-derived Products"
+      ],
+      "Grains & Flours": [
+        "Grains & Flours"
+      ],
+      "Imitation Meat": [
+        "Imitation Meat"
+      ],
+      "Miscellaneous": [
+        "Miscellaneous"
+      ],
+      "Mushrooms": [
+        "Mushrooms"
+      ],
+      "Oil & Fats": [
+        "Oil & Fats"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Pasta & Noodles": [
+        "Pasta & Noodles"
+      ],
+      "Powdered-products/supplements": [
+        "Powdered-products/supplements"
+      ],
+      "Ready-to-Eat / Processed Foods": [
+        "Ready-to-Eat / Processed Foods"
+      ],
+      "Restaurants": [
+        "Restaurants"
+      ],
+      "Snacks": [
+        "Snacks"
+      ],
+      "Soy-Based & Fermented Soy": [
+        "Soy-Based & Fermented Soy"
+      ],
+      "Sprouts": [
+        "Sprouts"
+      ],
+      "Stem": [
+        "Stem"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Industrial": {
+      "Acid mine drainage": [
+        "Acid mine drainage"
+      ],
+      "Agricultural Products": [
+        "Agricultural Products"
+      ],
+      "Cement": [
+        "Cement"
+      ],
+      "Equipments": [
+        "Equipments"
+      ],
+      "Industrial Effluent": [
+        "Industrial Effluent"
+      ],
+      "Industrial Products": [
+        "Industrial Products"
+      ],
+      "Mines": [
+        "Mines"
+      ],
+      "Oil Fields": [
+        "Oil Fields"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Pharmaceutical Plant": [
+        "Pharmaceutical Plant"
+      ],
+      "Tanneries": [
+        "Tanneries"
+      ],
+      "Unknown": [
+        "Unknown"
+      ],
+      "Wastewater": [
+        "Wastewater"
+      ]
+    },
+    "Microbial Fuel Cell": {
+      "Biofilm": [
+        "Biofilm"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Natural Habitats": {
+      "Acidic Bog": [
+        "Acidic Bog"
+      ],
+      "Basin": [
+        "Basin"
+      ],
+      "Glacial": [
+        "Glacial"
+      ],
+      "Mangrove": [
+        "Mangrove"
+      ],
+      "Mare": [
+        "Mare"
+      ],
+      "Marsh": [
+        "Marsh"
+      ],
+      "Salt Mine": [
+        "Salt Mine"
+      ],
+      "Salt Pan": [
+        "Salt Pan"
+      ],
+      "Salt lake": [
+        "Salt lake"
+      ],
+      "Seagrass": [
+        "Seagrass"
+      ],
+      "Seawater": [
+        "Seawater"
+      ],
+      "Snowy": [
+        "Snowy"
+      ],
+      "Soda lake": [
+        "Soda lake"
+      ],
+      "Submarine Ridge": [
+        "Submarine Ridge"
+      ]
+    },
+    "Personal Care Products": {
+      "Baby Care": [
+        "Baby Care"
+      ],
+      "Bath & Body": [
+        "Bath & Body"
+      ],
+      "Grooming Accessories": [
+        "Grooming Accessories"
+      ],
+      "Make-up Kits": [
+        "Make-up Kits"
+      ],
+      "Women's Care": [
+        "Women's Care"
+      ]
+    },
+    "Personal Items": {
+      "Automobile": [
+        "Automobile"
+      ],
+      "Cigarette": [
+        "Cigarette"
+      ],
+      "Make-up Kits": [
+        "Make-up Kits"
+      ],
+      "Mobile Phones": [
+        "Mobile Phones"
+      ]
+    },
+    "Plant": {
+      "Algae": [
+        "Algae"
+      ],
+      "Cactus": [
+        "Cactus"
+      ],
+      "Decaying Material": [
+        "Decaying Material"
+      ],
+      "Epidermis/Bark": [
+        "Epidermis/Bark"
+      ],
+      "Flowering Plant/Flower": [
+        "Flowering Plant/Flower"
+      ],
+      "Fruit": [
+        "Fruit"
+      ],
+      "Gall": [
+        "Gall"
+      ],
+      "Grass/Grassland": [
+        "Grass/Grassland"
+      ],
+      "Herbal Medicine": [
+        "Herbal Medicine"
+      ],
+      "Leaf": [
+        "Leaf"
+      ],
+      "Medicinal Plants": [
+        "Medicinal Plants"
+      ],
+      "Moss": [
+        "Moss"
+      ],
+      "Murine": [
+        "Lichen"
+      ],
+      "Mushrooms": [
+        "Mushrooms"
+      ],
+      "Nectar": [
+        "Nectar"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Phyllosphere": [
+        "Phyllosphere"
+      ],
+      "Plant Waste": [
+        "Plant Waste"
+      ],
+      "Root": [
+        "Root"
+      ],
+      "Sap": [
+        "Sap"
+      ],
+      "Seed/Seedling": [
+        "Seed/Seedling"
+      ],
+      "Slime Mold": [
+        "Slime Mold"
+      ],
+      "Stem": [
+        "Stem"
+      ],
+      "Unknown": [
+        "Unknown"
+      ],
+      "leaf": [
+        "leaf"
+      ]
+    },
+    "Poultry": {
+      "Poultry": [
+        "Poultry"
+      ]
+    },
+    "Public Spaces": {
+      "Beach Utilities": [
+        "Beach Utilities"
+      ],
+      "Gym/Fitness Center": [
+        "Gym/Fitness Center"
+      ],
+      "Parks": [
+        "Parks"
+      ],
+      "Pool": [
+        "Pool"
+      ],
+      "Public Buildings": [
+        "Public Buildings"
+      ],
+      "Public Transportation": [
+        "Public Transportation"
+      ],
+      "Shopping Centers": [
+        "Shopping Centers"
+      ],
+      "Streets": [
+        "Streets"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Residential Areas": {
+      "Care Facility": [
+        "Care Facility"
+      ],
+      "Household": [
+        "Household"
+      ]
+    },
+    "Rocks": {
+      "Igneous Rocks": [
+        "Igneous Rocks"
+      ],
+      "Metamorphic Rocks": [
+        "Metamorphic Rocks"
+      ],
+      "Minerals": [
+        "Minerals"
+      ],
+      "Other Rocks": [
+        "Other Rocks"
+      ],
+      "Sedimentary Rocks": [
+        "Sedimentary Rocks"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Soil": {
+      "Agricultural Soil": [
+        "Agricultural Soil"
+      ],
+      "Alpine Soil": [
+        "Alpine Soil"
+      ],
+      "Biofilm": [
+        "Biofilm"
+      ],
+      "Clay Soil": [
+        "Clay Soil"
+      ],
+      "Coastal Soil": [
+        "Coastal Soil"
+      ],
+      "Compost": [
+        "Compost"
+      ],
+      "Contaminated Soil": [
+        "Contaminated Soil"
+      ],
+      "Forest Soil": [
+        "Forest Soil"
+      ],
+      "Grassland Soil": [
+        "Grassland Soil"
+      ],
+      "Industrial Soil": [
+        "Industrial Soil"
+      ],
+      "Lakewater": [
+        "Lakewater"
+      ],
+      "Landfill Soil": [
+        "Landfill Soil"
+      ],
+      "Manure": [
+        "Manure"
+      ],
+      "Manured Lands": [
+        "Manured Lands"
+      ],
+      "Moraine Soil": [
+        "Moraine Soil"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Paddy Soil": [
+        "Paddy Soil"
+      ],
+      "Peat Soil": [
+        "Peat Soil"
+      ],
+      "Radioactive Soil": [
+        "Radioactive Soil"
+      ],
+      "Rhizosphere Soil": [
+        "Rhizosphere Soil"
+      ],
+      "Salt-based Soil": [
+        "Salt-based Soil"
+      ],
+      "Sedimentary Soil": [
+        "Sedimentary Soil"
+      ],
+      "Soil Crust": [
+        "Soil Crust"
+      ],
+      "Unknown": [
+        "Unknown"
+      ],
+      "Urban Soil/Fields": [
+        "Urban Soil/Fields"
+      ]
+    },
+    "Solidwaste": {
+      "Agricultural Waste": [
+        "Agricultural Waste"
+      ],
+      "Dumpyard": [
+        "Dumpyard"
+      ],
+      "Food Waste": [
+        "Food Waste"
+      ],
+      "Industrial And Hazardous Waste": [
+        "Industrial And Hazardous Waste"
+      ],
+      "Municipal Solid Waste": [
+        "Municipal Solid Waste"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Plastic": [
+        "Plastic"
+      ],
+      "Treatment Plant": [
+        "Treatment Plant"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Space": {
+      "Incubated in Space": [
+        "Incubated in Space"
+      ],
+      "International Space Station": [
+        "International Space Station"
+      ],
+      "Mars": [
+        "Mars"
+      ],
+      "Mir Space Station": [
+        "Mir Space Station"
+      ],
+      "Spacecraft": [
+        "Spacecraft"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Symbiont": {
+      "Murine": [
+        "Lichen"
+      ]
+    },
+    "Unknown": {
+      "Municipal Solid Waste": [
+        "Municipal Solid Waste"
+      ],
+      "Unknown": [
+        "Unknown"
+      ]
+    },
+    "Water": {
+      "Acidic Bog": [
+        "Acidic Bog"
+      ],
+      "Agricultural Water": [
+        "Agricultural Water"
+      ],
+      "Biofilm": [
+        "Biofilm"
+      ],
+      "Contaminated Soil": [
+        "Contaminated Soil"
+      ],
+      "Contaminated Water": [
+        "Contaminated Water"
+      ],
+      "Estuarinewater": [
+        "Estuarinewater"
+      ],
+      "Groundwater": [
+        "Groundwater"
+      ],
+      "HVAC System": [
+        "HVAC System"
+      ],
+      "Hot spring": [
+        "Hot spring"
+      ],
+      "Lakewater": [
+        "Lakewater"
+      ],
+      "Others": [
+        "Others"
+      ],
+      "Pondwater": [
+        "Pondwater"
+      ],
+      "Rainwater": [
+        "Rainwater"
+      ],
+      "Riverwater": [
+        "Riverwater"
+      ],
+      "Seawater": [
+        "Seawater"
+      ],
+      "Tap Water": [
+        "Tap Water"
+      ],
+      "Unknown": [
+        "Unknown"
+      ],
+      "Water Storage": [
+        "Water Storage"
+      ],
+      "Waterfall": [
+        "Waterfall"
+      ],
+      "Waterfilters": [
+        "Waterfilters"
+      ]
+    },
+    "Wild": {
+      "Nematode": [
+        "Nematode"
+      ]
+    },
+    "Work Spaces": {
+      "Miscellaneous": [
+        "Miscellaneous"
+      ]
+    }
+  },
+  "Hospital-associated": {
+    "Hospital Clinical Environment": {
+      "Infusion and IV Equipment": [
+        "Platlet Concentrate"
+      ]
+    },
+    "Hospital Environment Sample": {
+      "Bacteremia": [
+        "Unknown"
+      ],
+      "Beds and Support Equipment": [
+        "Bed",
+        "Bedside Table",
+        "Care Cart",
+        "Examination Table",
+        "Incubator",
+        "Treatment Furniture",
+        "Walker"
+      ],
+      "Catheter-associated Infections": [
+        "Catheter"
+      ],
+      "Emergency and Trauma Equipment": [
+        "Emergency Room",
+        "Transport Bag",
+        "Trauma kit"
+      ],
+      "Hospital Sink": [
+        "Hospital surface"
+      ],
+      "Infection Control and Hygiene": [
+        "Cleaning equipment",
+        "Disinfectant",
+        "Disinfectant Dispenser",
+        "Face Mask/Respirator",
+        "Gloves",
+        "Sanitizing Wipes",
+        "Soap Dispenser",
+        "Sterilizing Station"
+      ],
+      "Infusion and IV Equipment": [
+        "Blood Bag",
+        "Catheter",
+        "Feeding Tube",
+        "Infusion Pump",
+        "Intravenous pole",
+        "Perfusion Fluid",
+        "Platlet Concentrate",
+        "RBC Bag",
+        "Urine Bag"
+      ],
+      "Kidney Disorders": [
+        "Transport Medium"
+      ],
+      "Medical Imaging Equipment": [
+        "Endoscope",
+        "Ultrasound machine"
+      ],
+      "Miscellaneous": [
+        "Comtaminated Supplements",
+        "Contaminated Medicine",
+        "Hospital Food",
+        "Hospital Sewage",
+        "Hospital Surface",
+        "Hospital Water",
+        "Hospital surface",
+        "Insect",
+        "Intensive Care Unit",
+        "Live Vaccines",
+        "Medical Waste",
+        "Miscellaneous",
+        "Miscellaneous Fluids",
+        "Neonatal Intensive Care Unit",
+        "Newborn Nursery",
+        "OT Room",
+        "Other Instruments",
+        "Phone",
+        "Refrigerator",
+        "Unknown",
+        "Vaccum Extrcator"
+      ],
+      "Miscellaneous Surgery Sites": [
+        "Comtaminated Supplements",
+        "Incubator"
+      ],
+      "Monitoring and Diagnostic Equipment": [
+        "Blood Pressure cuff",
+        "Canula",
+        "Diagnostic Kit",
+        "ECG device",
+        "Other Instruments",
+        "Pulse oximeter",
+        "Stethoscope",
+        "Syringe",
+        "Thermometer"
+      ],
+      "Neurological Surgeries": [
+        "Catheter"
+      ],
+      "Nosocomial Infections": [
+        "Unknown"
+      ],
+      "Reproductive System Infections/Illnesses": [
+        "Cervical/Vaginal"
+      ],
+      "Respiratory Infections/Illnesses": [
+        "Biopsy",
+        "Unknown"
+      ],
+      "Soft Tissue Infections/Colonization": [
+        "Biopsy",
+        "Pus",
+        "Wound Swab"
+      ],
+      "Solid Tumors": [
+        "Catheter"
+      ],
+      "Specialized Medical Equipment": [
+        "Contraceptive Device",
+        "Dialysis Fluid",
+        "Dialysis Machine",
+        "Urostomy Device"
+      ],
+      "Sterilization and Disinfection Equipment": [
+        "Autoclave",
+        "Instrument Washers"
+      ],
+      "Surgical and Therapeutic Equipment": [
+        "Anesthesia Machine",
+        "Defibrillator",
+        "Endotracheal Tube",
+        "Face Mask/Respirator",
+        "Infusion Pump",
+        "Nebulizer",
+        "Sterile Field",
+        "Support Equipments",
+        "Surgical Instruments",
+        "Suture",
+        "Syringe",
+        "Tracheostomy Tube",
+        "Unknown",
+        "Ventilator",
+        "Ventricular Assist Device"
+      ],
+      "Unknown": [
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Unsorted Bacterial Infections": [
+        "Catheter",
+        "Unknown"
+      ],
+      "Unsorted Bacterial infections": [
+        "Unknown"
+      ]
+    },
+    "Human Clinical Sample": {
+      "Abdominal and Thoracic Injuries": [
+        "Bronchoalveolar Lavage"
+      ],
+      "Allergic Disorders": [
+        "Nasal",
+        "Rectal Swab",
+        "Stool",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Amputations": [
+        "Bone",
+        "Pus",
+        "Rectal Swab",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Anastomosis": [
+        "Unknown"
+      ],
+      "Animal Bites and Stings": [
+        "Biopsy",
+        "Pus",
+        "Swab",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Arboviral Infections": [
+        "Blood"
+      ],
+      "Asymptomatic/Healthy": [
+        "Axillary Swab",
+        "Bile",
+        "Biopsy",
+        "Breast Milk",
+        "Cervical/Vaginal",
+        "Ear Swab",
+        "Eye Swab",
+        "Gallbladder",
+        "Genital Swab",
+        "Inguinal Swab",
+        "Intestinal",
+        "Nasal",
+        "Oral Swab",
+        "Pleural Fluid",
+        "Rectal Swab",
+        "Rectovaginal Swab",
+        "Saliva",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine"
+      ],
+      "Autoimmune Diseases": [
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Peritoneal Fluid",
+        "Rectal Swab",
+        "Skin",
+        "Sputum",
+        "Stool",
+        "Throat",
+        "Unknown",
+        "Urine"
+      ],
+      "Autoinflammatory Diseases": [
+        "Throat",
+        "Unknown"
+      ],
+      "Babesia Infection": [
+        "Blood"
+      ],
+      "Bacteremia": [
+        "Abdominal",
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Drainage Fluid",
+        "Nasal",
+        "Perianal Swab",
+        "Peritoneal Fluid",
+        "Plasma",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Serum",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Biliary Tract Surgeries": [
+        "Peritoneal Fluid",
+        "Unknown"
+      ],
+      "Bone Infection/Inflammation": [
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "Catheter",
+        "Drainage Fluid",
+        "Nasal",
+        "Peritoneal Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Spine",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Burns and Soft Tissue Injuries": [
+        "Abdominal",
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Inguinal Swab",
+        "Nasal",
+        "Pus",
+        "Rectal Swab",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Swab",
+        "Synovial Fluid",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Bursitis": [
+        "Biopsy",
+        "Bursa Sample",
+        "Skin Swab",
+        "Synovial Fluid",
+        "Uncategorized Fluid"
+      ],
+      "CNS Infections": [
+        "Autopsy",
+        "Biopsy",
+        "Blood",
+        "CSF",
+        "Catheter",
+        "Eye Swab",
+        "Inguinal Swab",
+        "Intestinal",
+        "Nasal",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Spine",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Throat",
+        "Tracheal",
+        "Unknown",
+        "Urethral Swab",
+        "Urine",
+        "Wound Swab"
+      ],
+      "CNS infections": [
+        "Autopsy",
+        "CSF",
+        "Rectal Swab",
+        "Uncategorized Fluid",
+        "Unknown"
+      ],
+      "COVID-19": [
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Peritoneal Fluid",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Cardiac Disorders": [
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Decubitus Swab",
+        "Inguinal Swab",
+        "Oral Swab",
+        "Pacemaker",
+        "Perianal Swab",
+        "Pericardial",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urethral Swab",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Cardiovascular Surgeries": [
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Pus",
+        "Tracheal",
+        "Unknown"
+      ],
+      "Catheter-associated Infections": [
+        "Blood",
+        "Catheter",
+        "Pus",
+        "Tracheal",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Cerebrovascular Diseases": [
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Decubitus Swab",
+        "Drainage Fluid",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Tracheal",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Circulatory Conditions": [
+        "Blood",
+        "Nasal",
+        "Peritoneal Fluid",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Tracheal",
+        "Urine"
+      ],
+      "Congenital Disorders": [
+        "Nasal",
+        "Rectal Swab",
+        "Tracheal",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Cryptococcal and Fungal Meningitis": [
+        "Blood"
+      ],
+      "Demyelinating Diseases": [
+        "Blood",
+        "Throat"
+      ],
+      "Disorders of Consciousness": [
+        "Blood",
+        "Sputum",
+        "Unknown"
+      ],
+      "EAEC Infection": [
+        "Unknown"
+      ],
+      "ETEC Infection": [
+        "Stool",
+        "Unknown"
+      ],
+      "Ear Infection": [
+        "Biopsy",
+        "Blood",
+        "Ear Swab",
+        "Lymph Node",
+        "Nasal",
+        "Pus",
+        "Rectal Swab",
+        "Swab",
+        "Throat",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Ebola and Other Hemorrhagic Fevers": [
+        "Blood"
+      ],
+      "Encephalitis and Meningitis": [
+        "Blood",
+        "Sputum"
+      ],
+      "Endocrine Disorders": [
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Cervical/Vaginal",
+        "Decubitus Swab",
+        "Intestinal",
+        "Nasal",
+        "Oral Swab",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Epilepsy and Seizure Disorders": [
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Drainage Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Tracheal",
+        "Unknown",
+        "Urine"
+      ],
+      "ExPEC Infection": [
+        "Blood",
+        "Cervical/Vaginal",
+        "Intestinal",
+        "Peritoneal Fluid",
+        "Pus",
+        "Sputum",
+        "Throat",
+        "Unknown",
+        "Urethral Swab",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Eye Infection": [
+        "Biopsy",
+        "Blood",
+        "Drainage Fluid",
+        "Eye Swab",
+        "Lens",
+        "Pus",
+        "Swab",
+        "Tear",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Vitreous Humor",
+        "Wound Swab"
+      ],
+      "Fractures and Bone Injuries": [
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Drainage Fluid",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Fungemia": [
+        "Stool"
+      ],
+      "Gallbladder and Biliary Tract Disorders": [
+        "Abdominal",
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Catheter",
+        "Cyst",
+        "Drainage Fluid",
+        "Gallbladder",
+        "Implant",
+        "Peritoneal Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stones",
+        "Stool",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Gastrointestinal Disorders": [
+        "Abdominal",
+        "Bile",
+        "Biopsy",
+        "Bleb",
+        "Blood",
+        "Breast Milk",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Cecal",
+        "Cervical/Vaginal",
+        "Cyst",
+        "Dialysis Fluid",
+        "Drainage Fluid",
+        "Fistula",
+        "Gallbladder",
+        "Gastric",
+        "Inguinal Swab",
+        "Intestinal",
+        "Metagenomic",
+        "Oral Swab",
+        "Perianal Swab",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Rectovaginal Swab",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Gastrointestinal Surgeries": [
+        "Bile",
+        "Blood",
+        "Drainage Fluid",
+        "Fistula",
+        "Intestinal",
+        "Rectal Swab",
+        "Swab",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Gynecological Surgeries": [
+        "Uncategorized Fluid",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Head Injury and Traumatic Brain Injury": [
+        "Axillary Swab",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Decubitus Swab",
+        "Drainage Fluid",
+        "Nasal",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Hematologic Cancers": [
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Nasal",
+        "Oral Swab",
+        "Peritoneal Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Hematologic Disorders": [
+        "Blood",
+        "CSF",
+        "Metagenomic",
+        "Nasal",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Unknown",
+        "Urethral Swab",
+        "Urine"
+      ],
+      "Hepatitis": [
+        "Bile",
+        "Blood",
+        "Peritoneal Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Unknown",
+        "Urine"
+      ],
+      "Herpesvirus Infections": [
+        "Sputum",
+        "Uncategorized Fluid"
+      ],
+      "Human Immunodeficiency Virus (HIV)": [
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Nasal",
+        "Peritoneal Fluid",
+        "Rectal Swab",
+        "Unknown",
+        "Urine"
+      ],
+      "Immunodeficiency Disorders": [
+        "Blood",
+        "Bone",
+        "Lung",
+        "Pus",
+        "Stool",
+        "Tracheal",
+        "Unknown"
+      ],
+      "Implant-associated Infections": [
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "Implant",
+        "Nasal",
+        "Oral Swab",
+        "Pus",
+        "Rectal Swab",
+        "Skin",
+        "Skin Swab",
+        "Swab",
+        "Synovial Fluid",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Influenza and other Respiratory Viral Infections": [
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Nasal",
+        "Sputum",
+        "Stool",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Urine"
+      ],
+      "Infusion and IV Equipment": [
+        "Canula",
+        "Catheter"
+      ],
+      "Kidney Disorders": [
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Catheter",
+        "Dialysis Fluid",
+        "Drainage Fluid",
+        "Nasal",
+        "Peritoneal Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stones",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Liver Disorders": [
+        "Abdominal",
+        "Aspirate/Biopsy",
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Cyst",
+        "Drainage Fluid",
+        "Peritoneal Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Tissues",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Lymph Node Infections": [
+        "Biopsy",
+        "Blood",
+        "Lymph",
+        "Lymph Node",
+        "Pus",
+        "Skin",
+        "Unknown"
+      ],
+      "Mastitis": [
+        "Breast Milk",
+        "Milk",
+        "Pus",
+        "Skin Swab",
+        "Unknown"
+      ],
+      "Metabolic Disorders": [
+        "Stool",
+        "Urine"
+      ],
+      "Metagenomic": [
+        "Intestinal",
+        "Rectal Swab",
+        "Stool"
+      ],
+      "Miscellaneous": [
+        "Hospital Surface",
+        "Intensive Care Unit"
+      ],
+      "Miscellaneous Surgery Sites": [
+        "Abdominal",
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Cyst",
+        "Drainage Fluid",
+        "Inguinal Swab",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Skin",
+        "Sputum",
+        "Swab",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Monitoring and Diagnostic Equipment": [
+        "Vital Monitor"
+      ],
+      "Movement Disorders": [
+        "Sputum",
+        "Unknown",
+        "Urine"
+      ],
+      "Neurodegenerative Disorders": [
+        "Blood",
+        "Rectal Swab",
+        "Sputum",
+        "Urine"
+      ],
+      "Neurological Surgeries": [
+        "Blood",
+        "Sputum",
+        "Tracheal",
+        "Urine"
+      ],
+      "Neuromuscular Disorders": [
+        "Muscle",
+        "Sputum",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Nosocomial Infections": [
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Dialysis Fluid",
+        "Eye Swab",
+        "Nasal",
+        "Perianal Swab",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urethral Swab",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Nutritional Disorders": [
+        "Bile",
+        "Decubitus Swab",
+        "Oral Swab",
+        "Rectal Swab"
+      ],
+      "Oncological Surgeries/Treatments": [
+        "Bile",
+        "Rectal Swab",
+        "Stool",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine"
+      ],
+      "Opportunistic Fungal Infections": [
+        "Sputum",
+        "Urine"
+      ],
+      "Oral Infection/Colonization": [
+        "Biopsy",
+        "Metagenomic",
+        "Nasal",
+        "Oral Swab",
+        "Pus",
+        "Root Canal",
+        "Saliva",
+        "Teeth",
+        "Tooth",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Orthopedic Surgeries": [
+        "Biopsy",
+        "Bone",
+        "Implant",
+        "Pus",
+        "Synovial Fluid",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine"
+      ],
+      "Other Injuries": [
+        "Abdominal",
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "CSF",
+        "Catheter",
+        "Drainage Fluid",
+        "Eye Swab",
+        "Inguinal Swab",
+        "Perianal Swab",
+        "Perineal Swab",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Skin",
+        "Sputum",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Pancreatic Disorders": [
+        "Abdominal",
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Cyst",
+        "Drainage Fluid",
+        "Oral Swab",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Parvovirus": [
+        "Stool"
+      ],
+      "Peripheral Nervous System Disorders": [
+        "Blood",
+        "Bone",
+        "Perianal Swab",
+        "Peritoneal Fluid",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Pinworm Infections": [
+        "Blood"
+      ],
+      "Plastic and Reconstructive Surgeries": [
+        "Urine",
+        "Wound Swab"
+      ],
+      "Poisoned/Intoxicated": [
+        "Perianal Swab",
+        "Rectal Swab",
+        "Tracheal",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Pregnancy-related Disorders": [
+        "Amniotic Fluid",
+        "Blood",
+        "Cervical/Vaginal",
+        "Placental",
+        "Rectal Swab",
+        "Stool",
+        "Throat",
+        "Unknown",
+        "Uterine"
+      ],
+      "Rare Tropical Infections": [
+        "Skin",
+        "Unknown"
+      ],
+      "Reproductive System Infections/Illnesses": [
+        "Amniotic Fluid",
+        "Autopsy",
+        "Biopsy",
+        "Blood",
+        "Cervical/Vaginal",
+        "Cyst",
+        "Drainage Fluid",
+        "Genital Swab",
+        "IUDs",
+        "Lymph Node",
+        "Nasal",
+        "Penile Swab",
+        "Peritoneal Fluid",
+        "Placental",
+        "Pleural Fluid",
+        "Prostatic",
+        "Pus",
+        "Rectal Swab",
+        "Rectovaginal Swab",
+        "Scrotal/Testicular",
+        "Semen",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Respiratory Infections/Illnesses": [
+        "Abdominal",
+        "Autopsy",
+        "Axillary Swab",
+        "Bile",
+        "Biopsy",
+        "Bladder",
+        "Blood",
+        "Bone",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Decubitus Swab",
+        "Drainage Fluid",
+        "Ear Swab",
+        "Gastric",
+        "Hospital surface",
+        "Intestinal",
+        "Laryngeal",
+        "Lung",
+        "Lymph Node",
+        "Mediastinal",
+        "Metagenomic",
+        "Nasal",
+        "Perianal Swab",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Respiratory Samples",
+        "Resuscitation bag",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Throat",
+        "Tracheal",
+        "Transplant Donor",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urethral Swab",
+        "Urine",
+        "Wound Swab"
+      ],
+      "STDs": [
+        "Blood",
+        "Bone",
+        "Cervical/Vaginal",
+        "Eye Swab",
+        "Genital Swab",
+        "Penile Swab",
+        "Pus",
+        "Rectal Swab",
+        "Semen",
+        "Skin",
+        "Skin Swab",
+        "Swab",
+        "Synovial Fluid",
+        "Throat",
+        "Unknown",
+        "Urethral Swab",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "STEC Infection": [
+        "Stool",
+        "Unknown"
+      ],
+      "Sepsis/Septic Shock": [
+        "Abdominal",
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Catheter",
+        "Cervical/Vaginal",
+        "Decubitus Swab",
+        "Drainage Fluid",
+        "Gallbladder",
+        "Gastric",
+        "Perianal Swab",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Soft Tissue Infections/Colonization": [
+        "Abdominal",
+        "Aspirate/Biopsy",
+        "Axillary Swab",
+        "Bile",
+        "Biopsy",
+        "Blister",
+        "Blood",
+        "Bone",
+        "Breast Milk",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Cervical/Vaginal",
+        "Cyst",
+        "Decubitus Swab",
+        "Drainage Fluid",
+        "Ear Swab",
+        "Eye Swab",
+        "Graft",
+        "Hair",
+        "Inguinal Swab",
+        "Lymph Node",
+        "Mammilla Swab",
+        "Metagenomic",
+        "Muscle",
+        "Nail",
+        "Nasal",
+        "Perianal Swab",
+        "Perineal Swab",
+        "Peritoneal Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Scalp Swab",
+        "Sebaceous Gland",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Throat",
+        "Transport Medium",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab",
+        "Wound/Skin"
+      ],
+      "Solid Tumors": [
+        "Abdominal",
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Cervical/Vaginal",
+        "Drainage Fluid",
+        "Eye Swab",
+        "Intestinal",
+        "Oral Swab",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Saliva",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ],
+      "Spinal and Neck Injuries": [
+        "Pleural Fluid",
+        "Sputum",
+        "Tracheal",
+        "Wound Swab"
+      ],
+      "Surgical and Therapeutic Equipment": [
+        "Tracheostomy Tube"
+      ],
+      "Systemic Fungal Infections": [
+        "Tracheal"
+      ],
+      "Transplant Donor": [
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Transplant Recepient": [
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Drainage Fluid",
+        "Nasal",
+        "Peritoneal Fluid",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Transplant Rejection": [
+        "Bronchoalveolar Lavage"
+      ],
+      "Trauma Surgeries": [
+        "Sputum"
+      ],
+      "UPEC Infection": [
+        "Unknown"
+      ],
+      "UTIs": [
+        "Abdominal",
+        "Bile",
+        "Biopsy",
+        "Bladder",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Cervical/Vaginal",
+        "Drainage Fluid",
+        "Inguinal Swab",
+        "Intestinal",
+        "Nasal",
+        "Oral Swab",
+        "Penile Swab",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Sputum",
+        "Stones",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urethral Swab",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Uncategorized Neurological Disorders": [
+        "Blood",
+        "Catheter",
+        "Rectal Swab",
+        "Saliva",
+        "Sputum",
+        "Stool",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine"
+      ],
+      "Unknown": [
+        "Abdominal",
+        "Aspirate/Biopsy",
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Eye Swab",
+        "Feces",
+        "Skin",
+        "Skin Swab",
+        "Stool",
+        "Swab",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Unsorted Bacterial Infections": [
+        "Abdominal",
+        "Amniotic Fluid",
+        "Aspirate/Biopsy",
+        "Autopsy",
+        "Bile",
+        "Biopsy",
+        "Blood",
+        "Bone",
+        "Breast Milk",
+        "CSF",
+        "Catheter",
+        "Cervical/Vaginal",
+        "Cyst",
+        "Drainage Fluid",
+        "Ear Swab",
+        "Eye Swab",
+        "Fat Tissue",
+        "Fetus",
+        "Fistula",
+        "Graft",
+        "Hair",
+        "Implant",
+        "Lung",
+        "Lymph Node",
+        "Mediastinal",
+        "Metagenomic",
+        "Milk",
+        "Muscle",
+        "Peritoneal Fluid",
+        "Pleural Fluid",
+        "Pus",
+        "Rectal Swab",
+        "Rectovaginal Swab",
+        "Saliva",
+        "Serum",
+        "Skin",
+        "Skin Swab",
+        "Spleen",
+        "Stones",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Throat",
+        "Tooth",
+        "Tracheal",
+        "Umbilical Cord",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Uterine",
+        "Wound Swab",
+        "Wound/Skin"
+      ],
+      "Unsorted Bacterial infections": [
+        "Biopsy",
+        "Hospital surface",
+        "Swab",
+        "Uncategorized Fluid",
+        "Unknown"
+      ],
+      "Urological Surgeries": [
+        "Biopsy",
+        "Unknown",
+        "Urine"
+      ],
+      "Uterine Disorder": [
+        "Rectal Swab"
+      ],
+      "Vascular Disorders": [
+        "Biopsy",
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Pus",
+        "Rectal Swab",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Ventilator-associated Pneumonia": [
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Lung",
+        "Sputum",
+        "Stool",
+        "Throat",
+        "Tracheal",
+        "Unknown",
+        "Urine"
+      ]
+    },
+    "Pediatric Clinical Sample": {
+      "Asymptomatic/Healthy": [
+        "Intestinal",
+        "Nasal",
+        "Oral Swab",
+        "Rectal Swab",
+        "Stool",
+        "Throat",
+        "Unknown",
+        "Urine"
+      ],
+      "Autoimmune Diseases": [
+        "Urine"
+      ],
+      "Bacteremia": [
+        "Blood",
+        "Unknown"
+      ],
+      "Beds and Support Equipment": [
+        "Care Cart"
+      ],
+      "Bone Infection/Inflammation": [
+        "Synovial Fluid"
+      ],
+      "Burns and Soft Tissue Injuries": [
+        "Wound Swab"
+      ],
+      "CNS Infections": [
+        "Blood",
+        "CSF",
+        "Stool",
+        "Unknown"
+      ],
+      "Cardiac Disorders": [
+        "Urine"
+      ],
+      "Congenital Disorders": [
+        "Pleural Fluid",
+        "Sputum",
+        "Stool",
+        "Urine",
+        "Wound Swab"
+      ],
+      "Ear Infection": [
+        "Ear Swab"
+      ],
+      "Eye Infection": [
+        "Biopsy",
+        "Eye Swab",
+        "Pus"
+      ],
+      "Gastrointestinal Disorders": [
+        "Biopsy",
+        "Blood",
+        "Catheter",
+        "Fetus",
+        "Gastric",
+        "Intestinal",
+        "Peritoneal Fluid",
+        "Rectal Swab",
+        "Sputum",
+        "Stool",
+        "Unknown"
+      ],
+      "Hematologic Cancers": [
+        "Blood"
+      ],
+      "Kidney Disorders": [
+        "Unknown"
+      ],
+      "Liver Disorders": [
+        "Pus"
+      ],
+      "Lymph Node Infections": [
+        "Lymph Node",
+        "Unknown"
+      ],
+      "Metabolic Disorders": [
+        "Sputum"
+      ],
+      "Nosocomial Infections": [
+        "Blood",
+        "CSF",
+        "Catheter"
+      ],
+      "Oral Infection/Colonization": [
+        "Oral Swab",
+        "Saliva",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Pregnancy-related Disorders": [
+        "Unknown"
+      ],
+      "Reproductive System Infections/Illnesses": [
+        "Cervical/Vaginal",
+        "Lymph Node",
+        "Placental"
+      ],
+      "Respiratory Infections/Illnesses": [
+        "Blood",
+        "Bronchoalveolar Lavage",
+        "Catheter",
+        "Inguinal Swab",
+        "Nasal",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Throat",
+        "Tracheal",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "Sepsis/Septic Shock": [
+        "Blood",
+        "Oral Swab",
+        "Peritoneal Fluid",
+        "Pus",
+        "Swab",
+        "Synovial Fluid",
+        "Tracheal",
+        "Unknown"
+      ],
+      "Soft Tissue Infections/Colonization": [
+        "Nasal",
+        "Pus",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Unknown",
+        "Wound Swab"
+      ],
+      "UTIs": [
+        "Unknown",
+        "Urine"
+      ],
+      "Uncategorized Neurological Disorders": [
+        "Unknown",
+        "Urine"
+      ],
+      "Unknown": [
+        "Respiratory Samples",
+        "Unknown"
+      ],
+      "Unsorted Bacterial Infections": [
+        "Biopsy",
+        "Catheter",
+        "Drainage Fluid",
+        "Eye Swab",
+        "Milk",
+        "Peritoneal Fluid",
+        "Stool",
+        "Umbilical Cord",
+        "Unknown"
+      ]
+    },
+    "Unknown": {
+      "Unknown": [
+        "Unknown"
+      ]
+    }
+  },
+  "Laboratory-based": {
+    "Unknown": {
+      "Unknown": [
+        "Unknown"
+      ]
+    }
+  },
+  "Unknown": {
+    "Unknown": {
+      "Unknown": [
+        "Abdominal",
+        "Amniotic Fluid",
+        "Bile",
+        "Biopsy",
+        "Bladder",
+        "Blood",
+        "Bone",
+        "Bronchoalveolar Lavage",
+        "CSF",
+        "Cerebrospinal Fluid",
+        "Cervical/Vaginal",
+        "Drainage Fluid",
+        "Ear",
+        "Ear Swab",
+        "Feces",
+        "Gastric",
+        "Genital",
+        "Genital Swab",
+        "Implant",
+        "Intestinal",
+        "Lung",
+        "Lymph Node",
+        "Meat/Organ",
+        "Metagenomic",
+        "Milk",
+        "Ocular",
+        "Oral",
+        "Oral Swab",
+        "Pericardial",
+        "Peritoneal Fluid",
+        "Placental",
+        "Pus",
+        "Respiratory Samples",
+        "Saliva",
+        "Semen",
+        "Skin",
+        "Skin Swab",
+        "Sputum",
+        "Stool",
+        "Swab",
+        "Synovial Fluid",
+        "Tissues",
+        "Tracheal",
+        "Uncategorized Fluid",
+        "Unknown",
+        "Urine",
+        "Uterine",
+        "Wound Swab"
+      ]
+    }
+  }
+}

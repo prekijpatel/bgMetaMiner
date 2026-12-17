@@ -1,4 +1,4 @@
-bgMetaMiner — OUTPUT COLUMN REFERENCE
+bgMetaMiner — OUTPUT GUIDE
 =====================================
 
 Column names are case-sensitive and are reproduced as implemented.
